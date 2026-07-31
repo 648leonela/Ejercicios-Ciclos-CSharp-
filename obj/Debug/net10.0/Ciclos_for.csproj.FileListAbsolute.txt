@@ -1,0 +1,14 @@
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/bin/Debug/net10.0/Ciclos_for
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/bin/Debug/net10.0/Ciclos_for.deps.json
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/bin/Debug/net10.0/Ciclos_for.runtimeconfig.json
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/bin/Debug/net10.0/Ciclos_for.dll
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/bin/Debug/net10.0/Ciclos_for.pdb
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.GeneratedMSBuildEditorConfig.editorconfig
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.AssemblyInfoInputs.cache
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.AssemblyInfo.cs
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.csproj.CoreCompileInputs.cache
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.dll
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/refint/Ciclos_for.dll
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.pdb
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/Ciclos_for.genruntimeconfig.cache
+/home/cohorte-5/Escritorio/Leonela/Ciclos_for/obj/Debug/net10.0/ref/Ciclos_for.dll
