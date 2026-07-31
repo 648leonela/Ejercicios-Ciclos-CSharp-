@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ciclos_for")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4fd5cd9ddfd25a9c1b59707869c865eaa5fe84e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ciclos_for")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ciclos_for")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
